@@ -166,20 +166,20 @@ EMAIL_PASSWORD=''  # app password if using Gmail
 
 ## Getting Started
 
-### Docker (Recommended)
+### Docker
 
 ```bash
 docker compose up -d --build
 ```
 
-Initialize Postgres (first run only):
+<!-- Initialize Postgres (first run only):
 
 ```bash
 docker compose exec -T postgres psql -U postgres -d rata -c "CREATE EXTENSION IF NOT EXISTS pgcrypto;"
 docker compose exec -T auth-service sh -lc "npx prisma db push --accept-data-loss --config prisma.config.ts"
 docker compose exec -T schedule-service sh -lc "npx prisma db push --accept-data-loss --config prisma.config.ts"
 docker compose restart auth-service schedule-service
-```
+``` -->
 
 Useful commands:
 
