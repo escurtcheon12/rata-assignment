@@ -406,7 +406,7 @@ query GetCustomer {
 }
 ```
 
-## Response Types
+## Response Type
 
 ### `CustomerResponseDto`
 
